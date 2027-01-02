@@ -13,14 +13,14 @@
 		"test": "npm run test --workspaces"
 	},
 	"dependencies": {
-		"@oxlint/plugins": "1.95.0"
+		"@oxlint/plugins": "1.100.0"
 	},
 	"devDependencies": {
 		"@types/node": "26.3.0",
 		"@w0s/tsconfig": "3.2.2",
 		"concurrently": "10.1.0",
 		"oxfmt": "0.84.0",
-		"oxlint": "1.95.0",
+		"oxlint": "1.100.0",
 		"oxlint-tsgolint": "7.1.2000",
 		"publint": "0.3.24",
 		"rimraf": "6.1.7",
